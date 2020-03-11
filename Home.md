@@ -1,1 +1,1 @@
-Welcome to the SAI wiki!
+SAI 위키 홈입니다 ~
